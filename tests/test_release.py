@@ -38,6 +38,7 @@ def _release_tree(root: Path, version: str = "7.6.5") -> Path:
             {"name": "codex-speed", "version": version, "skills": "./skills/"}
         ),
         "README.md": "plugin readme\n",
+        "LICENSE": "MITNC-1.0\n",
         "skills/codex-speed/SKILL.md": "skill instructions\n",
         "skills/codex-speed/LICENSE": "MIT\n",
         "skills/codex-speed/THIRD_PARTY.md": "upstream notice\n",
@@ -85,6 +86,7 @@ def test_archive_uses_manifest_version_whitelist_and_current_provenance(tmp_path
         assert names == {
             ".codex-plugin/plugin.json",
             "README.md",
+            "LICENSE",
             "skills/codex-speed/SKILL.md",
             "skills/codex-speed/LICENSE",
             "skills/codex-speed/THIRD_PARTY.md",
@@ -93,6 +95,8 @@ def test_archive_uses_manifest_version_whitelist_and_current_provenance(tmp_path
             "skills/codex-speed/_vendor/token_pulse/domain.py",
             "skills/codex-speed/_vendor/token_pulse/recent.py",
         }
+        assert archive.read("LICENSE") == b"MITNC-1.0\n"
+        assert archive.read("skills/codex-speed/LICENSE") == b"MIT\n"
         assert all(info.date_time == (1980, 1, 1, 0, 0, 0) for info in archive.infolist())
         source = json.loads(archive.read("skills/codex-speed/SOURCE.json"))
         assert source["plugin_version"] == "4.2.0"

@@ -21,6 +21,7 @@ VENDOR_PATH = SKILL_PATH / "_vendor" / "token_pulse"
 REQUIRED_FILES = (
     Path(".codex-plugin/plugin.json"),
     Path("README.md"),
+    Path("LICENSE"),
     SKILL_PATH / "SKILL.md",
     SKILL_PATH / "LICENSE",
     SKILL_PATH / "THIRD_PARTY.md",

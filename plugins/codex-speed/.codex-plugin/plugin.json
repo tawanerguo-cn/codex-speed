@@ -2,7 +2,7 @@
   "name": "codex-speed",
   "version": "0.3.0",
   "description": "Read recent Codex generation speed, run explicit benchmarks, and inspect local history.",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["codex", "benchmark", "tokens-per-second"],
   "skills": "./skills/",
   "requires_local_executor": true

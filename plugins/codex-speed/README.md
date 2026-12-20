@@ -17,4 +17,7 @@ codex plugin add codex-speed@tawanerguo-codex-tools
 
 没有可计算的近期记录时会说明原因，不会自动发起测速。需要 Codex CLI 和 Python 3.11+。
 
-本插件部分代码来自 [TokenPulse](https://github.com/zzccchen/token-pulse)，遵循 MIT License。
+## 许可证
+
+Codex Speed 的原创部分采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。
+插件中来自 [TokenPulse](https://github.com/zzccchen/token-pulse) 的代码保留原 [MIT 许可证](skills/codex-speed/LICENSE)。
